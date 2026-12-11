@@ -1,4 +1,4 @@
-# これは模写です。 完成したサイトです⇩
+# これは模写です。 完成したサイトのURLです。⇩
 # https://oyaoyasan.github.io/PHOTO-BOOK/?utm_source=chatgpt.com
 公式には、Githubに公開okと書いてあったのでの載せてみました。
 公式サイトです→https://code-jump.com/?utm_source=chatgpt.com
